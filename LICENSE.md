@@ -80,6 +80,6 @@ By using, building, modifying, contributing to, or distributing WSA Next, you ag
 
 ---
 
-**License transition notice:** This Markdown license is being published as the proposed source-available/community-extension licensing document. The repository's existing `LICENSE` file has **not** been deleted or replaced by this operation. Third-party components retain their own licenses. Before making this the sole authoritative repository license, the maintainers should review the transition and obtain appropriate legal advice.
+**Scope and status:** This custom source-available license applies to original WSA Next materials owned or controlled by WSA-Next / AT Tech Zone in this repository, except where a file-level notice or separate component license identifies different terms. Third-party components and materials owned by independent contributors are not relicensed by this document. This is not an OSI-approved open-source license. It applies to versions distributed with this notice; earlier versions remain subject to the terms that accompanied them.
 
 For licensing, commercial-use, branding, redistribution, or contribution questions, contact the WSA-Next project maintainers.
