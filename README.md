@@ -47,7 +47,7 @@ Built with care by [AT Tech Zone](https://www.youtube.com/@AT_Tech_Zone) — MR 
 
 ## Introduction
 
-**WSA Next** is a professional-grade, open-source tool that automates the entire process of installing **Windows Subsystem for Android (WSA)** with or without **Google Play Store** on Windows 10 and Windows 11.
+**WSA Next** is a professional-grade, source-available tool that automates the entire process of installing **Windows Subsystem for Android (WSA)** with or without **Google Play Store** on Windows 10 and Windows 11.
 
 Installing WSA manually involves downloading large archives, extracting them with specific tools, configuring Windows features, patching settings files, and optionally integrating Google Apps — a process that can take hours and requires technical expertise. WSA Next eliminates all of that complexity with a **one-click installation experience**.
 
