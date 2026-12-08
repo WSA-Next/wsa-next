@@ -810,8 +810,6 @@ This project is distributed under the **Source-Available / Community-Extension L
 
 ---
 
----
-
 ## Support
 
 If **WSA Next** helps you run Android apps on Windows, here are the best ways to support the project:
@@ -824,7 +822,7 @@ If **WSA Next** helps you run Android apps on Windows, here are the best ways to
 
 ---
 
-<div align="center"><div align="center">
+<div align="center">
 
 ### Links
 
