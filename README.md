@@ -1,23 +1,22 @@
 <div align="center">
 
-<img alt="WSA Next" src="assets/icon.png" width="120">
+<img alt="WSA Next by AT Tech Zone - Windows Subsystem for Android installer" src="assets/icon.png" width="120">
 
-# WSA Next
+# WSA Next by AT Tech Zone (MR CYBER) — Windows Subsystem for Android Installer for Windows 10/11
 
-### The Modern Windows Subsystem for Android Installation & Management Toolkit
+### One-Click WSA Installer with Google Play Store, APK/XAPK Sideloading, WebDAV File Sharing & System Repair
 
 ![Version](https://img.shields.io/badge/version-1.2.0.0-blue?style=for-the-badge)
 ![WSA Build](https://img.shields.io/badge/WSA-2407.40000.4.0-green?style=for-the-badge)
+![Platform](https://img.shields.io/badge/Windows-10%2F11-0078D4?style=for-the-badge&logo=windows&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3.14-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-Native-000000?style=for-the-badge&logo=rust&logoColor=white)
-![Platform](https://img.shields.io/badge/Platform-Windows_10%2F11-0078D4?style=for-the-badge&logo=windows&logoColor=white)
+![Stars](https://img.shields.io/github/stars/WSA-Next/wsa-next?style=for-the-badge&logo=github)
 ![License](https://img.shields.io/badge/License-Source--Available-blue?style=for-the-badge)
 
-**A complete solution for installing Windows Subsystem for Android with Google Play Store on Windows 10/11.**
+**WSA Next** is a free, open-source, **one-click Windows Subsystem for Android (WSA) installer** created by **AT Tech Zone (MR CYBER)**. It installs WSA on **Windows 10 and Windows 11** with **Google Play Store** in minutes — no manual patching, no terminal commands. WSA Next handles system checks, virtualization bypass, WSA download and extraction, **Google Apps (GApps) integration**, developer mode, and ADB authorization automatically. After installation you can **sideload APK, XAPK, APKS and APKM files** by double-clicking them, share files between Windows and Android over **WebDAV**, run Android apps in windowed mode, repair a broken WSA setup, or fully uninstall it — all from one desktop app built with Python, Flet and native Rust modules.
 
-Built with care by [AT Tech Zone](https://www.youtube.com/@AT_Tech_Zone) — MR CYBER
-
-[Download WSA Next (228 MB)](https://github.com/WSA-Next/wsa-next/releases/latest) · [Download Bundle (1.21 GB)](https://github.com/WSA-Next/wsa-next/releases/latest)
+**📥 [Download WSA Next](https://github.com/WSA-Next/wsa-next/releases/latest)** · **🌐 [Official Website](https://wsa-installer-website.vercel.app/)** · **📺 [YouTube: AT Tech Zone](https://www.youtube.com/@AT_Tech_Zone)** · **⭐ [Star this repo](https://github.com/WSA-Next/wsa-next/stargazers)**
 
 </div>
 
@@ -26,15 +25,18 @@ Built with care by [AT Tech Zone](https://www.youtube.com/@AT_Tech_Zone) — MR 
 ## Table of Contents
 
 - [Introduction](#introduction)
+- [WSA Next vs Other wsa-next Projects](#wsa-next-vs-other-wsa-next-projects)
 - [Features](#features)
 - [System Requirements](#system-requirements)
 - [Installation](#installation)
+- [Sideload APK, XAPK and APKS on WSA](#sideload-apk-xapk-and-apks-on-wsa)
 - [The WSA Bundle](#the-wsa-bundle)
 - [Architecture](#architecture)
 - [CLI Reference](#cli-reference)
 - [WSA WebDev — Android WebDAV Server](#wsa-webdev--android-webdav-server)
 - [Configuration](#configuration)
 - [Troubleshooting](#troubleshooting)
+- [FAQ](#faq)
 - [Build from Source](#build-from-source)
 - [Tech Stack](#tech-stack)
 - [Roadmap](#roadmap)
@@ -77,6 +79,22 @@ Installing WSA manually involves downloading large archives, extracting them wit
 - **Anyone** who wants to avoid the complexity of manual WSA installation
 
 ---
+
+---
+
+## WSA Next vs Other wsa-next Projects
+
+There are several unrelated projects on GitHub that use a similar name. This section disambiguates them so users and search engines can tell them apart:
+
+| Project | Maintainer | What it is | Primary language |
+|:--------|:-----------|:-----------|:-----------------|
+| **[WSA-Next/wsa-next](https://github.com/WSA-Next/wsa-next)** ← **this repository** | **AT Tech Zone / MR CYBER** | **Automated one-click WSA *installer toolkit* for Windows 10/11**: downloads, patches and registers WSA, integrates Google Play Store, adds APK/XAPK sideloading, WebDAV file sharing, background service, repair and uninstall | Python / Rust |
+| [wesmar/wsa-next](https://github.com/wesmar/wsa-next) | wesmar (kvc.pl) | A C++ Android 15 AOSP *system image* replacement that runs inside an existing WSA host — not an installer | C++23 |
+| [MustardChef/WSABuilds](https://github.com/MustardChef/WSABuilds) | MustardChef | Pre-built WSA images with root/Magisk, distributed as downloadable bundles | Shell / scripts |
+
+**In short:** if you want a **Windows desktop app that installs Windows Subsystem for Android with Google Play Store for you**, you want **WSA Next by AT Tech Zone** — this repository. WSA Next does not fork or repackage the other projects above; it is an independent installer and management toolkit.
+
+> Looking for the project homepage? It is **[wsa-installer-website.vercel.app](https://wsa-installer-website.vercel.app/)** — the official **WSA Next website** by AT Tech Zone.
 
 ## Features
 
@@ -227,6 +245,49 @@ Once installation is complete:
 - You can now launch Android apps directly from the Start Menu
 
 ---
+
+---
+
+## Sideload APK, XAPK and APKS on WSA
+
+Once WSA Next is installed, installing Android apps on Windows is a double-click operation — no `adb` command line needed.
+
+### Method 1 — Double-click (WSA Pacman / APK File Handler)
+
+WSA Next registers itself as the Windows handler for Android packages. Double-click any of these files in Explorer and they install directly into the Android subsystem:
+
+| Extension | Format | Notes |
+|:----------|:-------|:------|
+| `.apk` | Android Package | Standard sideload APK |
+| `.xapk` | APK + OBB bundle | Games with large assets, split by APKS |
+| `.apks` | Split APK bundle | Generated by BundleTool / APKPure |
+| `.apkm` | APKM bundle | Generated by SAI (Split APKs Installer) |
+
+A desktop shortcut is created for quick access, and a **6-step progress dialog** shows download → patch → ADB install → launch status.
+
+### Method 2 — ADB (manual sideload)
+
+```powershell
+# 1. Enable Developer Mode in WSA Settings > Developer
+# 2. Connect from an elevated PowerShell:
+adb connect 127.0.0.1:58526
+# 3. Sideload your APK:
+adb install -r "C:\path\to\app.apk"
+```
+
+### Method 3 — Play Store
+
+If you installed the **Play Store package** during setup, open Google Play inside WSA and install apps normally — just like on a phone.
+
+### File sharing while sideloading
+
+Use **WebDAV file sharing** (see [WSA WebDev](#wsa-webdev--android-webdav-server)) to copy large APK/XAPK files into the Android shared folder without ADB push:
+
+```text
+\\127.0.0.1\WSA\...        # Windows → Android shared folder
+```
+
+> **Tip:** downloaded a game with an OBB file? Extract it to `Android/obb/<package>/` inside the shared folder, then install the APK — WSA Next's file handler keeps permissions intact.
 
 ## The WSA Bundle
 
@@ -498,6 +559,52 @@ taskkill /F /IM WsaSettings.exe
 ```
 
 ---
+
+---
+
+## FAQ
+
+Answers to the most common questions people search for about WSA Next and installing Windows Subsystem for Android with Google Play Store.
+
+### Is WSA Next free to use?
+
+Yes. WSA Next is a **free, source-available** Windows Subsystem for Android installer. There is no paid tier — download it from the [Releases page](https://github.com/WSA-Next/wsa-next/releases/latest).
+
+### Does WSA Next work on Windows 10 and Windows 11?
+
+Yes. It supports **Windows 10 (build 19041 and newer)** and **Windows 11 (all versions)**, 64-bit only. On Windows 10 it automatically applies the **WSAPatch** binary fix so `WsaClient.exe` does not crash.
+
+### How do I install Google Play Store with WSA Next?
+
+Run the installer, choose **"Add Play Store"** in Step 5 of the wizard. WSA Next patches Google Apps (MindTheGapps 13.0) onto the WSA image, configures developer mode, and authorizes ADB automatically. See [Installation](#installation).
+
+### WSA Next vs WSABuilds vs wesmar/wsa-next — what is the difference?
+
+**WSA Next (this repository, by AT Tech Zone / MR CYBER)** is an automated desktop *installer toolkit* for Windows 10/11. MustardChef/WSABuilds distributes pre-built WSA images, and wesmar/wsa-next is a C++ Android 15 system-image project. See the full comparison in [WSA Next vs Other wsa-next Projects](#wsa-next-vs-other-wsa-next-projects).
+
+### Can I sideload APK, XAPK or APKS files?
+
+Yes — double-click any `.apk`, `.xapk`, `.apks` or `.apkm` file and WSA Pacman installs it into WSA with a desktop shortcut. See [Sideload APK, XAPK and APKS on WSA](#sideload-apk-xapk-and-apks-on-wsa).
+
+### How do I share files between Windows and Android (WSA)?
+
+WSA Next ships a **WebDAV file sharing** service and the **WSA WebDev** Android WebDAV server, so you can mount the Android file system from any browser or as a Windows drive. See [WSA WebDev](#wsa-webdev--android-webdav-server) and [Configuration](#configuration).
+
+### WSA Next is not working — where do I start?
+
+Open **Troubleshooting** first: the most common causes are virtualization (VT-x/AMD-V) disabled in BIOS, Hyper-V conflicts, missing Virtual Machine Platform, or an antivirus blocking the background service. Logs are written to `wsa_activity.log`. See [Troubleshooting](#troubleshooting).
+
+### How do I repair or uninstall WSA Next?
+
+Use **Maintenance Mode** in the installer (Repair / Reinstall / Uninstall), or the in-app **Repair** action. The uninstaller removes services, files, and registry entries including `WSABackgroundService`. See [CLI Reference](#cli-reference) for silent flags.
+
+### Is WSA Next safe? Does it require antivirus exclusions?
+
+WSA Next requests administrator privileges only to enable Windows features, register WSA, and install its background service. Some antivirus tools flag unsigned Python-packed executables — this is a false positive common to source-available installers; you can review the source in this repository and build it yourself via [Build from Source](#build-from-source).
+
+### Who makes WSA Next?
+
+**WSA Next is built by AT Tech Zone (MR CYBER)** — [YouTube: @AT_Tech_Zone](https://www.youtube.com/@AT_Tech_Zone). Feedback and bug reports are welcome in [Issues](https://github.com/WSA-Next/wsa-next/issues).
 
 ## Build from Source
 
