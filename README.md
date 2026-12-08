@@ -810,7 +810,21 @@ This project is distributed under the **Source-Available / Community-Extension L
 
 ---
 
-<div align="center">
+---
+
+## Support
+
+If **WSA Next** helps you run Android apps on Windows, here are the best ways to support the project:
+
+- ⭐ **Star the repository** — it helps other users discover WSA Next on GitHub: [github.com/WSA-Next/wsa-next](https://github.com/WSA-Next/wsa-next/stargazers)
+- 🐛 **Report bugs or request features** — [Open an issue](https://github.com/WSA-Next/wsa-next/issues) or start a [discussion](https://github.com/WSA-Next/wsa-next/discussions)
+- 📺 **Subscribe** — installation guides and updates on [YouTube: AT Tech Zone](https://www.youtube.com/@AT_Tech_Zone)
+- ☕ **Donate** — [Buy Me a Coffee](https://buymeacoffee.com/mrcyberdev) to keep development going
+- 🔄 **Share** — link friends to the [official website](https://wsa-installer-website.vercel.app/) or the [latest release](https://github.com/WSA-Next/wsa-next/releases/latest)
+
+---
+
+<div align="center"><div align="center">
 
 ### Links
 
