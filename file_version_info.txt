@@ -1,7 +1,11 @@
-﻿# UTF-8
+# UTF-8
 #
-# For more details about fixed file info 'ffi' see:
-# https://learn.microsoft.com/en-us/windows/win32/api/verrsrc/ns-verrsrc-vs_fixedfileinfo
+# Shared version-info + icon spec for every WSA Next executable.
+# Used by scripts\build.ps1 (via scripts\patch_exe.py) and can be passed to
+# scripts\patch_exe.py to patch any other EXE with the same metadata.
+#
+# ICON: assets\icon.ico
+#
 VSVersionInfo(
   ffi=FixedFileInfo(
     filevers=(1, 2, 0, 0),
@@ -18,19 +22,15 @@ VSVersionInfo(
       [
         StringTable(
           '040904B0',
-          [
-            StringStruct('CompanyName', 'MR CYBER'),
-            StringStruct('FileDescription', 'WSA Installer Download Edition - Easy Android on Windows'),
-            StringStruct('FileVersion', '1.2.0.0'),
-            StringStruct('InternalName', 'WSA Installer'),
-            StringStruct('LegalCopyright', '(C) 2026 AT Tech Zone. All rights reserved.'),
-            StringStruct('OriginalFilename', 'WSA Installer.exe'),
-            StringStruct('ProductName', 'WSA Installer'),
-            StringStruct('ProductVersion', '1.2.0.0')
-          ]
-        )
-      ]
-    ),
+          [StringStruct('CompanyName', 'MR CYBER'),
+          StringStruct('FileDescription', 'WSA Next - Windows Subsystem for Android Next with Android 17 and Google Play Store included'),
+          StringStruct('FileVersion', '1.2.0.0'),
+          StringStruct('InternalName', 'WSA Next'),
+          StringStruct('LegalCopyright', '(C) 2026 MR CYBER. All rights reserved.'),
+          StringStruct('OriginalFilename', 'WSA Next.exe'),
+          StringStruct('ProductName', 'WSA Next'),
+          StringStruct('ProductVersion', '1.2.0.0')])
+      ]),
     VarFileInfo([VarStruct('Translation', [1033, 1200])])
   ]
 )

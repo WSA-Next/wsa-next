@@ -1,0 +1,37 @@
+[package]
+name = "wsa-next"
+version = "1.2.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "WSA Next - Windows Subsystem for Android Next with Android 17 and Google Play Store included"
+build = "build.rs"
+
+[[bin]]
+name = "wsa-next"
+path = "src/wsanext.rs"
+
+[[bin]]
+name = "wsa"
+path = "src/wsa.rs"
+
+[[bin]]
+name = "twrp"
+path = "src/twrp.rs"
+
+[[bin]]
+name = "wsa-next-setup"
+path = "src/wsa-next-setup.rs"
+
+[build-dependencies]
+
+[dependencies]
+eframe = { version = "0.31.1", default-features = false, features = ["glow", "default_fonts"] }
+flate2 = "1.1"
+png = "0.18"
+
+[profile.release]
+opt-level = "s"
+lto = "thin"
+strip = true
+panic = "abort"
+codegen-units = 1
